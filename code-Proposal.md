@@ -1,4 +1,4 @@
-Welcome to the code wiki!
+Welcome to the **code** wiki!
 
 * [MVP List](https://github.com/anel-guerrero/code/wiki/MVP-List)
 * [Database Schema](https://github.com/anel-guerrero/code/wiki/Database-Schema)
