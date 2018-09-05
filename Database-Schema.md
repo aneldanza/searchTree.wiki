@@ -38,6 +38,12 @@
 | body | text | not null |
 |created at| datetime | not null |
 |updated at | datetime| not null |
+* `user_id` references to `Users`
+* `question_id` references to `Questions`
+* `category_id` references to `Categories`
+* index on `user_id`
+* index on `question_id`
+* index on `category_id`
 ## Votes
 | Column Name | Data Type | Details |
 | ------------|---------|--------|
@@ -47,7 +53,7 @@
 | answer_id | integer | foreign key, not null, indexed |
 |created at| datetime | not null |
 |updated at | datetime| not null |
-## # Comments
+## Comments
 | Column Name | Data Type | Details |
 | ------------|---------|--------|
 | id          |integer    | primary key, not null|
