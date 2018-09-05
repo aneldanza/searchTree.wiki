@@ -44,15 +44,28 @@
 * index on `user_id`
 * index on `question_id`
 * index on `category_id`
+
+
 ## Votes
 | Column Name | Data Type | Details |
 | ------------|---------|--------|
 | id          |integer    | primary key, not null|
 | vote_type | integer | not null |
 | user_id | integer | foreign key, not null, indexed |
+| question_id | integer | foreign key, not null, indexed |
 | answer_id | integer | foreign key, not null, indexed |
 |created at| datetime | not null |
 |updated at | datetime| not null |
+
+
+* `user_id` references to `Users`
+* `question_id` references to `Questions`
+* `answer_id` references to `Answers`
+* index on `user_id`
+* index on `question_id`
+* index on `answer_id`
+
+
 ## Comments
 | Column Name | Data Type | Details |
 | ------------|---------|--------|
