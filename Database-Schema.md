@@ -76,3 +76,10 @@
 | body | text | not null |
 |created at| datetime | not null |
 |updated at | datetime| not null |
+
+* `user_id` references to `Users`
+* `question_id` references to `Questions`
+* `answer_id` references to `Answers`
+* index on `user_id`
+* index on `question_id`
+* index on `answer_id`
