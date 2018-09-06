@@ -1,0 +1,122 @@
+
+{
+  entities: {
+    users: {
+      11: {
+        id: 11,
+        username: "blue_macaw",
+        email: user1@email.com,
+        imgUrl: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+      },
+      25: {
+        id: 25,
+        username: "blue_toucan",
+        email: user2@email.com,
+        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      }
+    }
+    questions: {
+      1: {
+        id: 1,
+        categoryId: 1,
+        title: "how to thunk",
+        body: "bluebirds like blueberries",
+        authorId: 11,
+      },
+      2: {
+        id: 2,
+        categoryId: 2,
+        title: "what is stack overflow?",
+        body: "bluebirds also like blue potatoes",
+        authorId: 25,
+      },
+      3: {
+        id: 3,
+        categoryId: 3,
+        title: "How to merge state?",
+        body: "bluebirds are more like fruit",
+        authorId: 11,
+      }
+    },
+    answers: {
+      1: {
+        id: 1,
+        userId: 25,
+        questionId: 1,
+        category_id: 1,
+        body: "bluebirds like blueberries",
+        authorId: 11,
+      },
+      2: {
+        id: 2,
+        userId: 11,
+        questionId: 2,
+        category_id: 2,
+        body: "bluebirds also like blue potatoes",
+        authorId: 25,
+      },
+      3: {
+        id: 3,
+        userId: 11,
+        questionId: 3,
+        category_id: 3,
+        body: "bluebirds are more like fruit",
+        authorId: 11,
+      }
+    },
+    votes: {
+      1: {
+        id: 1,
+        voteType: 1,
+        likerId: 11,
+        questionId: 2,
+        answerId: 2
+      },
+      2: {
+        id: 2,
+        voteType: 2,
+        likerId: 11,
+        questionId: 3,
+        answerId: 2
+      },
+      3: {
+        id: 3,
+        voteType: 1,
+        likerId: 11,
+        questionId: 2,
+        answerId: 2
+      }
+    },
+    comments: {
+      1: {
+          id: 1,
+          authorId: 11,
+          answerId: 1,
+          questionId: 1,
+          body: "thanks"
+        },
+      1: {
+          id: 2,
+          authorId: 11,
+          answerId: 3,
+          questionId: 3,
+          body: "that didn't work"
+        },
+      1:{
+          id: 3,
+          authorId: 25,
+          answerId: 2,
+          questionId: 2,
+          body: "Here is better solution.."
+        }
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
+  },
+  session: { currentUserId: 25 }
+}
