@@ -4,6 +4,7 @@
        * `NavBar`
        * (main component goes here)
        * `Footer`
+
 The routes below will be displayed between `NavBar` and `Footer`
 
 * /
