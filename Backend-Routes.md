@@ -20,7 +20,7 @@
 * `PATCH / api/posts/:questionId/edit` - edit/update question
 
 ### Answers
-* `GET / api/questions/:questionId/:title/:answerId` - question answers show page
+* `GET / api/questions/:questionId/:title/:answerId` - current user's answer show page. It displays the page where user's answer is displayed
 * `PATCH / api/posts/:answerId/edit` - edit/update answer
 * `POST / api/questions/:questionId/:title` - new answer (nested on show question page)
 
