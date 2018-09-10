@@ -121,6 +121,6 @@
     { id: 7, type: comment},
     { id: 8, type: comment},
     { id: 9, type: comment}
-},
+  },
   session: { currentUserId: 2 }
 }
