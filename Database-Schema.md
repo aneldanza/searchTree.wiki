@@ -12,20 +12,38 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
+## Tags
+| Column Name | Data Type | Details |
+| ------------|---------|--------|
+| id          |integer    | primary key, not null|
+| category | string | not null, indexed |
+
+
+## Taggings
+| Column Name | Data Type | Details |
+| ------------|---------|--------|
+| id          |integer    | primary key, not null|
+| tag_id | integer | foreign key, indexed | 
+| user_id | integer | foreign key, indexed |
+* `user_id` references to `Users`
+* `tag_id` references to `Tags`
+* index on `user_id`
+* index on `tag_id`
+
 ## Questions
 | Column Name | Data Type | Details |
 | ------------|---------|--------|
 | id          |integer    | primary key, not null|
 | user_id | integer | foreign key, not null, indexed |
-| category_id | integer | foreign key, not null, indexed |
 | title | string | not null |
 | body | text | not null |
 |created at| datetime | not null |
 |updated at | datetime| not null |
+
 * `user_id` references to `Users`
-* `category_id` references to `Categories`
 * index on `user_id`
-* index on `category_id`
+
+
 ## Answers
 | Column Name | Data Type | Details |
 | ------------|---------|--------|
@@ -39,7 +57,6 @@
 * `question_id` references to `Questions`
 * index on `user_id`
 * index on `question_id`
-* index on `category_id`
 
 
 ## Votes
