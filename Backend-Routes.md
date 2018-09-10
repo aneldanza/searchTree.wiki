@@ -17,12 +17,12 @@
 * `GET / api/questions` - questions index page
 * `GET / api/questions/:question_id/` - question show page
 * `POST / api/questions/ask` - new question
-* `PATCH / api/posts/:question_id/edit` - edit/update question
+* `PATCH / api/posts/:question_id/` - edit/update question
 
 ### Answers
-* `GET / api/questions/:question_id/:title/:answer_id` - current user's answer show page. It renders the page where user's answer is displayed
+* `GET / api/questions/:question_id/:answer_id` - current user's answer show page. It renders the page where user's answer is displayed
 * `POST / api/questions/:question_id/` - new answer (nested on show question page)
-
+* `PATCH / api/posts/:answer_id/` - edit/update answer
 ### Comment
 All actions for comments are nested on question show pages
 * `GET / api/questions/:question_id/` - question show page
