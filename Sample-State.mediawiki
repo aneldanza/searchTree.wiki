@@ -2,17 +2,15 @@
 {
   entities: {
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
+      1: {
+        id: 1,
+        username: "user1",
         email: user1@email.com,
-        imgUrl: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
+      2: {
+        id: 2,
+        username: "user2",
         email: user2@email.com,
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     }
     questions: {
