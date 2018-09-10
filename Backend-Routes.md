@@ -6,7 +6,7 @@
 
 ### Users
 * `GET / api/users` - user index page
-* `GET / api/users/:userId/:username` - user show page
+* `GET / api/users/:user_id/:username` - user show page
 * `POST / api/users/signup` - user sign up page
 
 ### Session
@@ -15,15 +15,14 @@
 
 ### Questions
 * `GET / api/questions` - questions index page
-* `GET / api/questions/:questionId/:title` - question show page
+* `GET / api/questions/:question_id/` - question show page
 * `POST / api/questions/ask` - new question
-* `PATCH / api/posts/:questionId/edit` - edit/update question
+* `PATCH / api/posts/:question_id/edit` - edit/update question
 
 ### Answers
-* `GET / api/questions/:questionId/:title/:answerId` - current user's answer show page. It renders the page where user's answer is displayed
-* `PATCH / api/posts/:answerId/edit` - edit/update answer
-* `POST / api/questions/:questionId/:title` - new answer (nested on show question page)
+* `GET / api/questions/:question_id/:title/:answer_id` - current user's answer show page. It renders the page where user's answer is displayed
+* `POST / api/questions/:question_id/` - new answer (nested on show question page)
 
 ### Comment
 All actions for comments are nested on question show pages
-* `GET / api/questions/:questionId/:title` - question show page
+* `GET / api/questions/:question_id/` - question show page
