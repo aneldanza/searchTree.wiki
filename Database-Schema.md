@@ -37,7 +37,6 @@
 |updated at | datetime| not null |
 * `user_id` references to `Users`
 * `question_id` references to `Questions`
-* `category_id` references to `Categories`
 * index on `user_id`
 * index on `question_id`
 * index on `category_id`
