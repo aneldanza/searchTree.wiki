@@ -36,27 +36,21 @@
     answers: {
       1: {
         id: 1,
-        userId: 25,
+        userId: 2,
         questionId: 1,
-        category_id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        body: "You can append --allow-running-insecure-content",
       },
       2: {
         id: 2,
-        userId: 11,
+        userId: 1,
         questionId: 2,
-        category_id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        body: "The solution was simple. All I had to do was to add following html at the end of the creative tag <img src="http://bs.serving-sys.com/BurstingPipe/adServer.bs?cn=tf&c=19&mc=imp&pli=16649639&PluID=0&ord=12345&rtu=-1" border="0" width="1" height="1" />",
       },
       3: {
         id: 3,
-        userId: 11,
+        userId: 1,
         questionId: 3,
-        category_id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        body: "Please explain problem in more detail, so we can get better understanding of how to solve it",
       }
     },
     votes: {
@@ -114,5 +108,5 @@
     question form: ["title and body cannot be blank"],
     answer form: ["body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 2 }
 }
