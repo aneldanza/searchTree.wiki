@@ -91,11 +91,14 @@
 | id          |integer    | primary key, not null|
 | user_id | integer | foreign key, not null, indexed |
 | post_id | integer | foreign key, not null, indexed |
+| target_id | integer | foreign key, not null, indexed |
 | body | text | not null |
 |created at| datetime | not null |
 |updated at | datetime| not null |
 
 * `user_id` references to `Users`
 * `post_id` references to `Posts`
+* `target_id` references to `Posts`
 * index on `user_id`
 * index on `post_id`
+* index on `target_id`
