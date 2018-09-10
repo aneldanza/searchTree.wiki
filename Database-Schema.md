@@ -32,7 +32,6 @@
 | id          |integer    | primary key, not null|
 | user_id | integer | foreign key, not null, indexed |
 | question_id | integer | foreign key, not null, indexed |
-| category_id | integer | foreign key, not null, indexed |
 | body | text | not null |
 |created at| datetime | not null |
 |updated at | datetime| not null |
