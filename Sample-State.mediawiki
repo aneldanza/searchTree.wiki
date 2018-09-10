@@ -113,10 +113,14 @@
   },
   posts: {
     { id: 1, type: question},
-{ id: 1, type: question},
-{ id: 1, type: question},
-{ id: 1, type: question},
-{ id: 1, type: question},
+    { id: 2, type: question},
+    { id: 3, type: question},
+    { id: 4, type: answer},
+    { id: 5, type: answer},
+{ id: 5, type: answer},
+
+{ id: 5, type: answer},
+
 
   session: { currentUserId: 2 }
 }
