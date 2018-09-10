@@ -117,10 +117,10 @@
     { id: 3, type: question},
     { id: 4, type: answer},
     { id: 5, type: answer},
-{ id: 5, type: answer},
-
-{ id: 5, type: answer},
-
-
+    { id: 6, type: answer},
+    { id: 7, type: comment},
+    { id: 8, type: comment},
+    { id: 9, type: comment}
+},
   session: { currentUserId: 2 }
 }
