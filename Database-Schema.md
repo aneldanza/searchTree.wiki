@@ -24,10 +24,10 @@
 | ------------|---------|--------|
 | id          |integer    | primary key, not null|
 | tag_id | integer | foreign key, indexed | 
-| user_id | integer | foreign key, indexed |
-* `user_id` references to `Users`
+| question_id | integer | foreign key, indexed |
+* `question_id` references to `Qustions`
 * `tag_id` references to `Tags`
-* index on `user_id`
+* index on `question_id`
 * index on `tag_id`
 
 ## Questions
