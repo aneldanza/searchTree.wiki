@@ -25,7 +25,7 @@ The routes below will be displayed between `NavBar` and `Footer`
          `PostIndexItem`
 * `/questions/ask`
    * `QuestionForm`
-* `/questions/:questionId/:title`
+* `/questions/:questionId/`
    * `QuestonShow`
 * `/questions/posts/:questionId/edit`
    * `QuestionForm`
