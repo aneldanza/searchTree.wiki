@@ -7,7 +7,6 @@
 |session token| string    | not null, unique, indexed | 
 |password digest|string|not null|
 |email|string|not null, unique, indexed |
-|img url| string | not null|
 |created at| datetime | not null |
 |updated at | datetime| not null |
 * index on `username, unique: true`
