@@ -19,18 +19,21 @@
         title: "How to enable mixed content in Chrome using OS-X?",
         body: "I need to unblock mixed content to view an un-secure webpage on secured website. I cant find a way to do that. If I click shield or lock icon it doesn't give me an option to load the content. I'm using OS-X. ",
         authorId: 1,
+        postId: 1
       },
       2: {
         id: 2,
         title: "How to implement third-party impressions tracking URL from Sizmek?",
         body: "I've received 2 third-party tracking links for an Expanding banner ad. One of them is for Click Tracking and another is for Imps tracking.",
         authorId: 2,
+        postId: 2
       },
       3: {
         id: 3,
         title: "Graph part of sphere inside of a cone using MatLab",
         body: "Graph the portion of the sphere x^2+y^2+z^2=4, that lies inside the cone z=sqrt(x^2+y^2). Set axis: -2<=x<=2, -2<=y<=2, -2<=z<=2." using MatLab",
         authorId: 2,
+        postId: 3
       }
     },
     answers: {
@@ -39,18 +42,21 @@
         userId: 2,
         questionId: 1,
         body: "You can append --allow-running-insecure-content",
+        postId: 4
       },
       2: {
         id: 2,
         userId: 1,
         questionId: 2,
         body: "The solution was simple. All I had to do was to add following html at the end of the creative tag <img src="http://bs.serving-sys.com/BurstingPipe/adServer.bs?cn=tf&c=19&mc=imp&pli=16649639&PluID=0&ord=12345&rtu=-1" border="0" width="1" height="1" />",
+        postId: 5
       },
       3: {
         id: 3,
         userId: 1,
         questionId: 3,
         body: "Please explain problem in more detail, so we can get better understanding of how to solve it",
+        postId: 6
       }
     },
     votes: {
@@ -58,38 +64,41 @@
         id: 1,
         voteType: 1,
         likerId: 1,
-        questionId: 2,
+        postId: 2,
       },
       2: {
         id: 2,
         voteType: -1,
         likerId: 1,
-        answerId: 1
+        postId: 4
       },
       3: {
         id: 3,
         voteType: 1,
         likerId: 2,
-        questionId: 3,
+        postId: 3,
       }
     },
     comments: {
       1: {
           id: 1,
+          postId: 7
           authorId: 1,
-          answerId: 1,
+          targetId: 4,
           body: "thanks"
         },
       2: {
           id: 2,
+          postId: 8
           authorId: 1,
-          answerId: 3,
+          targetId: 6,
           body: "that didn't work"
         },
       3:{
           id: 3,
+          postId: 9
           authorId: 2,
-          questionId: 2,
+          targetId: 2,
           body: "Here is better solution.."
         }
     }
@@ -102,5 +111,12 @@
     question form: ["title and body cannot be blank"],
     answer form: ["body cannot be blank"],
   },
+  posts: {
+    { id: 1, type: question},
+{ id: 1, type: question},
+{ id: 1, type: question},
+{ id: 1, type: question},
+{ id: 1, type: question},
+
   session: { currentUserId: 2 }
 }
