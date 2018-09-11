@@ -30,27 +30,19 @@
 * index on `question_id`
 * index on `tag_id`
 
-## Posts
-| Column Name | Data Type | Details |
-| ------------|---------|--------|
-| id          |integer    | primary key, not null|
-| type | string | not null |
-
 ## Questions
 | Column Name | Data Type | Details |
 | ------------|---------|--------|
 | id          |integer    | primary key, not null|
 | user_id | integer | foreign key, not null, indexed |
-| post_id | integer | foreign key, not null, indexed |
 | title | string | not null |
 | body | text | not null |
 |created at| datetime | not null |
 |updated at | datetime| not null |
 
 * `user_id` references to `Users`
-* `post_id` references to `Posts`
 * index on `user_id`
-* index on `post_id`
+* has_many :votes as :post
 
 
 ## Answers
@@ -58,17 +50,16 @@
 | ------------|---------|--------|
 | id          |integer    | primary key, not null|
 | user_id | integer | foreign key, not null, indexed |
-| post_id | integer | foreign key, not null, indexed |
 | question_id | integer | foreign key, not null, indexed |
 | body | text | not null |
 |created at| datetime | not null |
 |updated at | datetime| not null |
+
 * `user_id` references to `Users`
 * `question_id` references to `Questions`
-* `post_id` references to `Posts`
 * index on `user_id`
 * index on `question_id`
-* index on `post_id`
+* has_many :votes as :post
 
 
 ## Votes
@@ -77,6 +68,7 @@
 | id          |integer    | primary key, not null|
 | vote_type | integer | not null |
 | post_id | integer | foreign key, not null, indexed |
+| post_type | string | not null |
 |created at| datetime | not null |
 |updated at | datetime| not null |
 
@@ -84,6 +76,7 @@
 * `post_id` references to `Posts`
 * index on `user_id`
 * index on `post_id`
+* belongs_to :post, polymorphic: true
 
 ## Comments
 | Column Name | Data Type | Details |
@@ -91,14 +84,13 @@
 | id          |integer    | primary key, not null|
 | user_id | integer | foreign key, not null, indexed |
 | post_id | integer | foreign key, not null, indexed |
-| target_id | integer | foreign key, not null, indexed |
+| post_type | string | not null |
 | body | text | not null |
 |created at| datetime | not null |
 |updated at | datetime| not null |
 
 * `user_id` references to `Users`
-* `post_id` references to `Posts`
 * `target_id` references to `Posts`
 * index on `user_id`
-* index on `post_id`
 * index on `target_id`
+* belongs_to :post, polymorphic: true
