@@ -42,7 +42,8 @@
 
 * `user_id` references to `Users`
 * index on `user_id`
-* has_many :votes as :post
+* has_many :votes as :post 
+* has_many :comments as :post  
 
 
 ## Answers
@@ -60,7 +61,7 @@
 * index on `user_id`
 * index on `question_id`
 * has_many :votes as :post
-
+* has_many :comments as :post  
 
 ## Votes
 | Column Name | Data Type | Details |
