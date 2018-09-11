@@ -91,7 +91,5 @@
 |updated at | datetime| not null |
 
 * `user_id` references to `Users`
-* `target_id` references to `Posts`
 * index on `user_id`
-* index on `target_id`
 * belongs_to :post, polymorphic: true
