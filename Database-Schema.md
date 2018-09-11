@@ -93,3 +93,4 @@
 * `user_id` references to `Users`
 * index on `user_id`
 * belongs_to :post, polymorphic: true
+* has_many :votes as :post 
