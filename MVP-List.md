@@ -10,7 +10,6 @@
 ### 3. Questions
 * users can ask questions
 * user must provide a title and a body to the question form
-* user must choose at least one tag
 ### 4. Answers
 * users can answer questions
 * user cannot leave body of answer blank
