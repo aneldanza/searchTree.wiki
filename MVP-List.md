@@ -21,7 +21,7 @@
 ### 6. Upvote/downvote answer/question
 * users can upvote/downvote an answer or a question
 * users cannot upvote or downvote the same post more than once
-**7. Tags**
+### 7. Add ReadMe file
+### 8. Tags
 * users can choose tags to specify the categories their question relates to
 * users can choose tags to specify the categories they would like to watch
-### 8. Add ReadMe file
