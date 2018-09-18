@@ -42,6 +42,7 @@
 
 * `user_id` references to `Users`
 * index on `user_id`
+* has_many `tags` through `taggings`
 * has_many :votes as :post 
 * has_many :comments as :post  
 
