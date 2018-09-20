@@ -68,6 +68,7 @@
 | Column Name | Data Type | Details |
 | ------------|---------|--------|
 | id          |integer    | primary key, not null|
+| user_id | integer | foreign_key, not null |
 | vote_type | integer | not null |
 | post_id | integer | foreign key, not null, indexed |
 | post_type | string | not null |
