@@ -75,7 +75,7 @@
 |updated at | datetime| not null |
 
 * `user_id` references to `Users`
-* `post_id` references to `Posts`
+* belongs_to :post, polymorphic: true
 * index on `user_id`
 * index on `post_id`
 * belongs_to :post, polymorphic: true
